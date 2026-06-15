@@ -1,0 +1,252 @@
+{
+  "version": "1.0",
+  "presentation": {
+    "stroke": {
+      "rgb": "FF0000",
+      "widthPt": 3.0
+    },
+    "slides": [
+      {
+        "id": "step-001",
+        "image": "images/001.png",
+        "imageSize": {
+          "widthPx": 1200,
+          "heightPx": 1920
+        },
+        "instruction": "ホーム画面より、設定アプリを開く。",
+        "highlights": [
+          {
+            "x": 0.68,
+            "y": 0.86,
+            "w": 0.20,
+            "h": 0.11,
+            "label": "設定"
+          }
+        ]
+      },
+      {
+        "id": "step-002",
+        "image": "images/002.png",
+        "imageSize": {
+          "widthPx": 1200,
+          "heightPx": 1920
+        },
+        "instruction": "画面の下から上へスライドし、全アプリを表示させる。",
+        "highlights": [
+          {
+            "x": 0.36,
+            "y": 0.92,
+            "w": 0.28,
+            "h": 0.06,
+            "label": "下から上へスワイプ"
+          }
+        ]
+      },
+      {
+        "id": "step-003",
+        "image": "images/003.png",
+        "imageSize": {
+          "widthPx": 1200,
+          "heightPx": 1920
+        },
+        "instruction": "中央付近に存在する \"設定\" アプリを開く。",
+        "highlights": [
+          {
+            "x": 0.44,
+            "y": 0.22,
+            "w": 0.14,
+            "h": 0.11,
+            "label": "設定"
+          }
+        ]
+      },
+      {
+        "id": "step-004",
+        "image": "images/004.png",
+        "imageSize": {
+          "widthPx": 1200,
+          "heightPx": 1920
+        },
+        "instruction": "設定アプリを開いたら、[システム] を選択する。",
+        "highlights": [
+          {
+            "x": 0.00,
+            "y": 0.52,
+            "w": 1.00,
+            "h": 0.09,
+            "label": "システム"
+          }
+        ]
+      },
+      {
+        "id": "step-005",
+        "image": "images/005.png",
+        "imageSize": {
+          "widthPx": 1200,
+          "heightPx": 1920
+        },
+        "instruction": "[リセットオプション] を選択する。",
+        "highlights": [
+          {
+            "x": 0.00,
+            "y": 0.46,
+            "w": 1.00,
+            "h": 0.09,
+            "label": "リセットオプション"
+          }
+        ]
+      },
+      {
+        "id": "step-006",
+        "image": "images/006.png",
+        "imageSize": {
+          "widthPx": 1200,
+          "heightPx": 1920
+        },
+        "instruction": "[すべてのデータを消去 (出荷時リセット)] を選択する。",
+        "highlights": [
+          {
+            "x": 0.00,
+            "y": 0.27,
+            "w": 1.00,
+            "h": 0.09,
+            "label": "すべてのデータを消去"
+          }
+        ]
+      },
+      {
+        "id": "step-007",
+        "image": "images/001.png",
+        "imageSize": {
+          "widthPx": 1200,
+          "heightPx": 1920
+        },
+        "instruction": "ホーム画面より、設定アプリを開く。",
+        "highlights": [
+          {
+            "x": 0.68,
+            "y": 0.86,
+            "w": 0.20,
+            "h": 0.11,
+            "label": "設定"
+          }
+        ]
+      },
+      {
+        "id": "step-008",
+        "image": "images/004.png",
+        "imageSize": {
+          "widthPx": 1200,
+          "heightPx": 1920
+        },
+        "instruction": "項目 [システム] を選択する。",
+        "highlights": [
+          {
+            "x": 0.00,
+            "y": 0.52,
+            "w": 1.00,
+            "h": 0.09,
+            "label": "システム"
+          }
+        ]
+      },
+      {
+        "id": "step-009",
+        "image": "images/007.png",
+        "imageSize": {
+          "widthPx": 1200,
+          "heightPx": 1920
+        },
+        "instruction": "[タブレット情報] を開く。",
+        "highlights": [
+          {
+            "x": 0.00,
+            "y": 0.69,
+            "w": 1.00,
+            "h": 0.09,
+            "label": "タブレット情報"
+          }
+        ]
+      },
+      {
+        "id": "step-010",
+        "image": "images/008.png",
+        "imageSize": {
+          "widthPx": 1200,
+          "heightPx": 1920
+        },
+        "instruction": "[ビルド番号] を連続でタップする。",
+        "highlights": [
+          {
+            "x": 0.00,
+            "y": 0.88,
+            "w": 1.00,
+            "h": 0.10,
+            "label": "ビルド番号"
+          }
+        ]
+      },
+      {
+        "id": "step-011",
+        "image": "images/007.png",
+        "imageSize": {
+          "widthPx": 1200,
+          "heightPx": 1920
+        },
+        "instruction": "一つ前の画面 (システム) に戻り、[開発者向けオプション] を選択する。",
+        "highlights": [
+          {
+            "x": 0.00,
+            "y": 0.48,
+            "w": 1.00,
+            "h": 0.09,
+            "label": "開発者向けオプション"
+          }
+        ]
+      },
+      {
+        "id": "step-012",
+        "image": "images/009.png",
+        "imageSize": {
+          "widthPx": 1200,
+          "heightPx": 1920
+        },
+        "instruction": "[USB デバッグ] を有効化する (スイッチを右に)。",
+        "highlights": [
+          {
+            "x": 0.79,
+            "y": 0.40,
+            "w": 0.19,
+            "h": 0.07,
+            "label": "USB デバッグ"
+          }
+        ]
+      },
+      {
+        "id": "step-013",
+        "image": "images/010.png",
+        "imageSize": {
+          "widthPx": 374,
+          "heightPx": 608
+        },
+        "instruction": "「このパソコンからの USB デバッグを常に許可する」にチェックを入れ、[許可] を選択する。",
+        "highlights": [
+          {
+            "x": 0.22,
+            "y": 0.53,
+            "w": 0.56,
+            "h": 0.12,
+            "label": "常に許可する"
+          },
+          {
+            "x": 0.73,
+            "y": 0.62,
+            "w": 0.18,
+            "h": 0.11,
+            "label": "許可"
+          }
+        ]
+      }
+    ]
+  }
+}

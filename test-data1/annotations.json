@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "presentation": {
+    "stroke": {
+      "rgb": "FF0000",
+      "widthPt": 3.0
+    },
+    "slides": [
+      {
+        "id": "step-001",
+        "image": "original_images/001.png",
+        "imageSize": {
+          "widthPx": 1200,
+          "heightPx": 1920
+        },
+        "instruction": "[USB デバッグ] を有効化する (スイッチを右に)",
+        "highlights": [
+          {
+            "x": 0.80,
+            "y": 0.41,
+            "w": 0.15,
+            "h": 0.05,
+            "label": "ここをON"
+          }
+        ]
+      }
+    ]
+  }
+}

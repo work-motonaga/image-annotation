@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/annotation.schema.json",
+  "title": "GUI Annotation Slide Spec",
+  "description": "Specification for generating annotated PowerPoint slides from screenshots.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "presentation"
+  ],
+  "properties": {
+    "version": {
+      "description": "Schema version. Currently fixed to 1.0.",
+      "type": "string",
+      "const": "1.0"
+    },
+    "presentation": {
+      "description": "Presentation-level settings and the list of annotated slides.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "slides"
+      ],
+      "properties": {
+        "stroke": {
+          "description": "Default red-box stroke style applied when rendering highlights.",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "rgb": {
+              "description": "Stroke color as 6-digit hexadecimal RGB without '#'. Example: FF0000.",
+              "type": "string",
+              "pattern": "^[0-9A-Fa-f]{6}$"
+            },
+            "widthPt": {
+              "description": "Stroke line width in points.",
+              "type": "number",
+              "minimum": 0.5,
+              "maximum": 12
+            }
+          }
+        },
+        "slides": {
+          "description": "Array of slide definitions to generate annotation outputs.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "image",
+              "imageSize",
+              "instruction",
+              "highlights"
+            ],
+            "properties": {
+              "id": {
+                "description": "Optional logical slide identifier used for stable output naming.",
+                "type": "string",
+                "minLength": 1
+              },
+              "image": {
+                "description": "Path or file name of the source screenshot image for this slide.",
+                "type": "string",
+                "minLength": 1
+              },
+              "imageSize": {
+                "description": "Declared pixel size of the source image used for validation and scaling.",
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "widthPx",
+                  "heightPx"
+                ],
+                "properties": {
+                  "widthPx": {
+                    "description": "Source image width in pixels.",
+                    "type": "integer",
+                    "minimum": 50,
+                    "maximum": 10000
+                  },
+                  "heightPx": {
+                    "description": "Source image height in pixels.",
+                    "type": "integer",
+                    "minimum": 50,
+                    "maximum": 10000
+                  }
+                }
+              },
+              "instruction": {
+                "description": "Natural-language operation step or instruction associated with this slide.",
+                "type": "string",
+                "minLength": 1
+              },
+              "highlights": {
+                "description": "List of normalized highlight rectangles to draw on the image.",
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "x",
+                    "y",
+                    "w",
+                    "h"
+                  ],
+                  "properties": {
+                    "x": {
+                      "description": "Left position of the rectangle, normalized to [0,1] against image width.",
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "y": {
+                      "description": "Top position of the rectangle, normalized to [0,1] against image height.",
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "w": {
+                      "description": "Rectangle width, normalized to (0,1] against image width.",
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "maximum": 1
+                    },
+                    "h": {
+                      "description": "Rectangle height, normalized to (0,1] against image height.",
+                      "type": "number",
+                      "exclusiveMinimum": 0,
+                      "maximum": 1
+                    },
+                    "label": {
+                      "description": "Optional human-readable label for the highlight region.",
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
